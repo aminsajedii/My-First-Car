@@ -7,7 +7,7 @@ import { CARS } from '../js/data/index.js';
 import { LANGS, DEFAULT_LANG as DEFAULT } from '../js/i18n/index.js';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const out = process.env.OUT_DIR || join(root, '_site');
-const site = (process.env.SITE_URL || 'https://aminsajedii.github.io/MyFirstCar/').replace(/\/*$/, '/');
+const site = (process.env.SITE_URL || 'https://aminsajedii.github.io/My-First-Car/').replace(/\/*$/, '/');
 
 const escape = (text) => String(text).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const urlFor = (code) => (code === DEFAULT ? site : `${site}${code}/`);

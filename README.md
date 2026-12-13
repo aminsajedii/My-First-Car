@@ -26,10 +26,10 @@ Before publishing: review the IIHS terms of use for reusing their list and price
 
 ## Publishing (GitHub Pages)
 
-1. Push this folder to a repository named `MyFirstCar`, branch `main`.
+1. Push this folder to a repository named `My-First-Car`, branch `main`.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Add the site in Google Search Console and submit `sitemap.xml` (put the verification file in `public/`).
 
 The page shell is `src/template.html`; `scripts/build-site.mjs` writes one page per language with title,
 description, canonical, hreflang, Open Graph and JSON-LD. A local build assumes
-`https://aminsajedii.github.io/MyFirstCar/`; set `SITE_URL` for another address.
+`https://aminsajedii.github.io/My-First-Car/`; set `SITE_URL` for another address.
