@@ -1,0 +1,13 @@
+{
+  "name": "my-first-car",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "start": "node scripts/build-site.mjs && node server.mjs",
+    "test": "node --test",
+    "photos": "node scripts/fetch-photos.mjs",
+    "share-images": "sh scripts/share-images.sh"
+  }
+}
